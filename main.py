@@ -1,5 +1,5 @@
-from diffusers import StableDiffusionPipeline, DPMSolverMultistepScheduler
 import torch
+from diffusers import StableDiffusionPipeline, DPMSolverMultistepScheduler
 
 model_id = "runwayml/stable-diffusion-v1-5"
 
@@ -22,7 +22,9 @@ prompt = input("Enter an image description: ")
 
 image = pipe(
     prompt,
-    num_inference_steps=10, # higher steps = better quality
+    negative_prompt="blurry, low quality, bad anatomy",
+    num_inference_steps=30,
+    guidance_scale=7.5,
     height=512,
     width=512
 ).images[0]
