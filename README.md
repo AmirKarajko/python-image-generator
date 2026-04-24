@@ -20,4 +20,4 @@ python -m pip install gradio
 * HDD: 6 GB
 
 ## Model Location
-After installation, the model is downloaded to the path: "C:\Users\User\.cache\huggingface\hub"
+After installation, the model is downloaded to the path: "C:\Users\User\\.cache\huggingface\hub"
