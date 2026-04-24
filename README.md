@@ -18,3 +18,6 @@ python -m pip install gradio
 * GPU: 6GB+ VRAM
 * RAM: 8GB+
 * HDD: 6 GB
+
+## Model Location
+After installation, the model is downloaded to the path: "C:\Users\User\.cache\huggingface\hub"
