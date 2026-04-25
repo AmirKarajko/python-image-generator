@@ -1,5 +1,5 @@
 # Python Image Generator
-Generate images locally.
+Generate images locally using the AI models in this code. These models are free, but not for commercial use.
 
 ## Setup
 * Install older Python 3.10 version: https://www.python.org/downloads/release/python-31011/
